@@ -1,0 +1,19 @@
+{
+  "apk": "output/device_pilot/2026-12-14/balanced-research/Uritect_Balanced_Research.apk",
+  "apk_sha256": "36cef2d9de6688ad40411924f4dfbd3e821ef808ab1400366ef3582414cd3f41",
+  "apk_bytes": 153675274,
+  "verified_debug_signature": true,
+  "version": "1.5.20-balanced.1",
+  "version_code": 1,
+  "package": "ph.edu.wvsu.uritect.balancedresearch",
+  "packaged_model_sha256": "a79525c433532ba235a00a7fad24d771688db9ab92d64108da82ba4224791121",
+  "packaged_policy_sha256": "e4a79c42f508bc731678b5a7027dee9ee73745aa3ea242166b45581331d9585a",
+  "original_apk_sha256": "a6501ba7931b4d94f3d9199a911c5946df86f298cb737777419e3afbbab8a4ee",
+  "calibration_reproduced_byte_for_byte": true,
+  "model_and_support_reproduced_byte_for_byte": true,
+  "parity_readings": 1300,
+  "level_mismatches": 0,
+  "confidence_mismatches_at_1e_minus_6": 0,
+  "device_test": "pending",
+  "independent_specimens": "pending"
+}

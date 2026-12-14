@@ -1,0 +1,4434 @@
+{
+  "summary": {
+    "baseline": {
+      "events": 130,
+      "individual_accuracy": 0.7876923076923077,
+      "all_ten_accuracy": 0.1,
+      "feature_stage_accepted": 41,
+      "feature_stage_retake_rate": 0.6846153846153846,
+      "feature_stage_accepted_all_ten_accuracy": 0.14634146341463414,
+      "scope": "Fixed target development photos with known localization. This is not end-to-end APK acceptance or disease accuracy.",
+      "macro_f1": 0.44884975617397505,
+      "weighted_f1": 0.7571440083101943,
+      "balanced_accuracy": 0.44723278474251,
+      "minority_n": 373,
+      "minority_recall": 0.4155495978552279,
+      "modal_recall": 0.9374325782092773,
+      "gap": 0.5218829803540495,
+      "paired_delta_intervals": {
+        "accuracy": [
+          0.0,
+          0.0
+        ],
+        "minority": [
+          0.0,
+          0.0
+        ],
+        "modal": [
+          0.0,
+          0.0
+        ],
+        "modal_minus_minority_gap": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "sqrt_inverse": {
+      "events": 130,
+      "individual_accuracy": 0.7761538461538462,
+      "all_ten_accuracy": 0.1076923076923077,
+      "feature_stage_accepted": 15,
+      "feature_stage_retake_rate": 0.8846153846153846,
+      "feature_stage_accepted_all_ten_accuracy": 0.13333333333333333,
+      "scope": "Fixed target development photos with known localization. This is not end-to-end APK acceptance or disease accuracy.",
+      "macro_f1": 0.5204648390094669,
+      "weighted_f1": 0.774339284515947,
+      "balanced_accuracy": 0.5315797956224939,
+      "minority_n": 373,
+      "minority_recall": 0.546916890080429,
+      "modal_recall": 0.8683926645091694,
+      "gap": 0.3214757744287404,
+      "paired_delta_intervals": {
+        "accuracy": [
+          -0.03135715786524723,
+          0.010236725217040174
+        ],
+        "minority": [
+          0.09349802371541502,
+          0.1716196619661966
+        ],
+        "modal": [
+          -0.09069543803809618,
+          -0.048471576295955006
+        ],
+        "modal_minus_minority_gap": [
+          -0.24141405659958237,
+          -0.1599447010679986
+        ]
+      }
+    },
+    "inverse": {
+      "events": 130,
+      "individual_accuracy": 0.7138461538461538,
+      "all_ten_accuracy": 0.06153846153846154,
+      "feature_stage_accepted": 16,
+      "feature_stage_retake_rate": 0.8769230769230769,
+      "feature_stage_accepted_all_ten_accuracy": 0.0,
+      "scope": "Fixed target development photos with known localization. This is not end-to-end APK acceptance or disease accuracy.",
+      "macro_f1": 0.5031351101082107,
+      "weighted_f1": 0.73461930254152,
+      "balanced_accuracy": 0.5548609016806263,
+      "minority_n": 373,
+      "minority_recall": 0.6273458445040214,
+      "modal_recall": 0.7486515641855448,
+      "gap": 0.12130571968152337,
+      "paired_delta_intervals": {
+        "accuracy": [
+          -0.10422565051324899,
+          -0.03965216519647155
+        ],
+        "minority": [
+          0.1583092582078087,
+          0.27177508536396083
+        ],
+        "modal": [
+          -0.2189498746867168,
+          -0.15861966945521325
+        ],
+        "modal_minus_minority_gap": [
+          -0.4544888378903405,
+          -0.34665018819201127
+        ]
+      }
+    }
+  },
+  "analytes": {
+    "baseline": {
+      "Leukocytes": {
+        "n": 130,
+        "accuracy": 0.5923076923076923,
+        "macro_f1_supported_reference_classes": 0.2749363630719563,
+        "unsupported_reference_classes": [],
+        "class_metrics": {
+          "Neg": {
+            "tp": 67,
+            "fn": 9,
+            "fp": 39,
+            "tn": 15,
+            "positive_support": 76,
+            "negative_support": 54,
+            "sensitivity": 0.881578947368421,
+            "specificity": 0.2777777777777778
+          },
+          "Trace 15": {
+            "tp": 9,
+            "fn": 29,
+            "fp": 12,
+            "tn": 80,
+            "positive_support": 38,
+            "negative_support": 92,
+            "sensitivity": 0.23684210526315788,
+            "specificity": 0.8695652173913043
+          },
+          "Small 70": {
+            "tp": 0,
+            "fn": 12,
+            "fp": 0,
+            "tn": 118,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "Moderate 125": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 2,
+            "tn": 125,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.984251968503937
+          },
+          "Large 500": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 129,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 15",
+            "Small 70",
+            "Moderate 125",
+            "Large 500"
+          ],
+          "matrix": [
+            [
+              67,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              27,
+              9,
+              0,
+              2,
+              0
+            ],
+            [
+              11,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "female_le_small_or_higher": {
+            "tp": 1,
+            "fn": 15,
+            "fp": 2,
+            "tn": 112,
+            "positive_support": 16,
+            "negative_support": 114,
+            "sensitivity": 0.0625,
+            "specificity": 0.9824561403508771,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70"
+            ]
+          },
+          "male_le_trace_or_higher": {
+            "tp": 15,
+            "fn": 39,
+            "fp": 9,
+            "tn": 67,
+            "positive_support": 54,
+            "negative_support": 76,
+            "sensitivity": 0.2777777777777778,
+            "specificity": 0.881578947368421,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70",
+              "Trace 15"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 15,
+            "fn": 39,
+            "fp": 9,
+            "tn": 67,
+            "positive_support": 54,
+            "negative_support": 76,
+            "sensitivity": 0.2777777777777778,
+            "specificity": 0.881578947368421,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70",
+              "Trace 15"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.29035087719298247,
+        "macro_specificity": 0.8263189927346039,
+        "cohens_kappa": 0.142714943386836
+      },
+      "Nitrite": {
+        "n": 130,
+        "accuracy": 0.9846153846153847,
+        "macro_f1_supported_reference_classes": 0.49612403100775193,
+        "unsupported_reference_classes": [],
+        "class_metrics": {
+          "Neg": {
+            "tp": 128,
+            "fn": 0,
+            "fp": 2,
+            "tn": 0,
+            "positive_support": 128,
+            "negative_support": 2,
+            "sensitivity": 1.0,
+            "specificity": 0.0
+          },
+          "Positive": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              128,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "nitrite_positive": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "positive_levels": [
+              "Positive"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.5,
+        "macro_specificity": 0.5,
+        "cohens_kappa": 0.0
+      },
+      "Urobilinogen": {
+        "n": 130,
+        "accuracy": 0.8076923076923077,
+        "macro_f1_supported_reference_classes": 0.5873015873015872,
+        "unsupported_reference_classes": [
+          "32",
+          "64",
+          "128"
+        ],
+        "class_metrics": {
+          "3.2": {
+            "tp": 100,
+            "fn": 2,
+            "fp": 23,
+            "tn": 5,
+            "positive_support": 102,
+            "negative_support": 28,
+            "sensitivity": 0.9803921568627451,
+            "specificity": 0.17857142857142858
+          },
+          "16": {
+            "tp": 5,
+            "fn": 23,
+            "fp": 2,
+            "tn": 100,
+            "positive_support": 28,
+            "negative_support": 102,
+            "sensitivity": 0.17857142857142858,
+            "specificity": 0.9803921568627451
+          },
+          "32": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "64": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "128": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "3.2",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "matrix": [
+            [
+              100,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              23,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_above_baseline_category": {
+            "tp": 5,
+            "fn": 23,
+            "fp": 2,
+            "tn": 100,
+            "positive_support": 28,
+            "negative_support": 102,
+            "sensitivity": 0.17857142857142858,
+            "specificity": 0.9803921568627451,
+            "positive_levels": [
+              "128",
+              "16",
+              "32",
+              "64"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.5794817927170868,
+        "macro_specificity": 0.8317927170868348,
+        "cohens_kappa": 0.21837421837421833
+      },
+      "Protein": {
+        "n": 130,
+        "accuracy": 0.8615384615384616,
+        "macro_f1_supported_reference_classes": 0.23140495867768596,
+        "unsupported_reference_classes": [
+          "1.0",
+          "3.0"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 112,
+            "fn": 0,
+            "fp": 18,
+            "tn": 0,
+            "positive_support": 112,
+            "negative_support": 18,
+            "sensitivity": 1.0,
+            "specificity": 0.0
+          },
+          "Trace": {
+            "tp": 0,
+            "fn": 12,
+            "fp": 0,
+            "tn": 118,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "0.3": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "1.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "3.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          ">=20.0": {
+            "tp": 0,
+            "fn": 4,
+            "fp": 0,
+            "tn": 126,
+            "positive_support": 4,
+            "negative_support": 126,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace",
+            "0.3",
+            "1.0",
+            "3.0",
+            ">=20.0"
+          ],
+          "matrix": [
+            [
+              112,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "renal_protein_0_3_or_higher": {
+            "tp": 0,
+            "fn": 6,
+            "fp": 0,
+            "tn": 124,
+            "positive_support": 6,
+            "negative_support": 124,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "positive_levels": [
+              "0.3",
+              "1.0",
+              "3.0",
+              ">=20.0"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 0,
+            "fn": 18,
+            "fp": 0,
+            "tn": 112,
+            "positive_support": 18,
+            "negative_support": 112,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "positive_levels": [
+              "0.3",
+              "1.0",
+              "3.0",
+              ">=20.0",
+              "Trace"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.25,
+        "macro_specificity": 0.8333333333333334,
+        "cohens_kappa": 0.0
+      },
+      "pH": {
+        "n": 130,
+        "accuracy": 0.7384615384615385,
+        "macro_f1_supported_reference_classes": 0.35494949494949496,
+        "unsupported_reference_classes": [
+          "6.5",
+          "8.0"
+        ],
+        "class_metrics": {
+          "5.0": {
+            "tp": 83,
+            "fn": 9,
+            "fp": 23,
+            "tn": 15,
+            "positive_support": 92,
+            "negative_support": 38,
+            "sensitivity": 0.9021739130434783,
+            "specificity": 0.39473684210526316
+          },
+          "6.0": {
+            "tp": 12,
+            "fn": 20,
+            "fp": 11,
+            "tn": 87,
+            "positive_support": 32,
+            "negative_support": 98,
+            "sensitivity": 0.375,
+            "specificity": 0.8877551020408163
+          },
+          "6.5": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "7.0": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 0,
+            "tn": 127,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 1.0
+          },
+          "7.5": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 129,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "8.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "8.5": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "5.0",
+            "6.0",
+            "6.5",
+            "7.0",
+            "7.5",
+            "8.0",
+            "8.5"
+          ],
+          "matrix": [
+            [
+              83,
+              9,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              20,
+              12,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {},
+        "macro_sensitivity": 0.32210144927536233,
+        "macro_specificity": 0.8974988491637256,
+        "cohens_kappa": 0.31034482758620685
+      },
+      "Blood": {
+        "n": 130,
+        "accuracy": 0.9,
+        "macro_f1_supported_reference_classes": 0.5717299578059072,
+        "unsupported_reference_classes": [
+          "Hemolyzed 10",
+          "Moderate 80"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 113,
+            "fn": 2,
+            "fp": 9,
+            "tn": 6,
+            "positive_support": 115,
+            "negative_support": 15,
+            "sensitivity": 0.9826086956521739,
+            "specificity": 0.4
+          },
+          "Non-hemolyzed 10": {
+            "tp": 3,
+            "fn": 9,
+            "fp": 3,
+            "tn": 115,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.25,
+            "specificity": 0.9745762711864406
+          },
+          "Hemolyzed 10": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Small 25": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 1,
+            "tn": 127,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 0.9921875
+          },
+          "Moderate 80": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Large 200": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 129,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 1.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Non-hemolyzed 10",
+            "Hemolyzed 10",
+            "Small 25",
+            "Moderate 80",
+            "Large 200"
+          ],
+          "matrix": [
+            [
+              113,
+              1,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              9,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "female_blood_study_positive": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 1,
+            "tn": 126,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.9921259842519685,
+            "positive_levels": [
+              "Hemolyzed 10",
+              "Large 200",
+              "Moderate 80",
+              "Small 25"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 6,
+            "fn": 9,
+            "fp": 2,
+            "tn": 113,
+            "positive_support": 15,
+            "negative_support": 115,
+            "sensitivity": 0.4,
+            "specificity": 0.9826086956521739,
+            "positive_levels": [
+              "Hemolyzed 10",
+              "Large 200",
+              "Moderate 80",
+              "Non-hemolyzed 10",
+              "Small 25"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.5581521739130435,
+        "macro_specificity": 0.8944606285310734,
+        "cohens_kappa": 0.39534883720930236
+      },
+      "Specific Gravity": {
+        "n": 130,
+        "accuracy": 0.5846153846153846,
+        "macro_f1_supported_reference_classes": 0.4926368170007021,
+        "unsupported_reference_classes": [
+          "1.000"
+        ],
+        "class_metrics": {
+          "1.000": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "1.005": {
+            "tp": 2,
+            "fn": 3,
+            "fp": 1,
+            "tn": 124,
+            "positive_support": 5,
+            "negative_support": 125,
+            "sensitivity": 0.4,
+            "specificity": 0.992
+          },
+          "1.010": {
+            "tp": 4,
+            "fn": 7,
+            "fp": 6,
+            "tn": 113,
+            "positive_support": 11,
+            "negative_support": 119,
+            "sensitivity": 0.36363636363636365,
+            "specificity": 0.9495798319327731
+          },
+          "1.015": {
+            "tp": 8,
+            "fn": 11,
+            "fp": 9,
+            "tn": 102,
+            "positive_support": 19,
+            "negative_support": 111,
+            "sensitivity": 0.42105263157894735,
+            "specificity": 0.918918918918919
+          },
+          "1.020": {
+            "tp": 3,
+            "fn": 18,
+            "fp": 10,
+            "tn": 99,
+            "positive_support": 21,
+            "negative_support": 109,
+            "sensitivity": 0.14285714285714285,
+            "specificity": 0.908256880733945
+          },
+          "1.025": {
+            "tp": 24,
+            "fn": 11,
+            "fp": 16,
+            "tn": 79,
+            "positive_support": 35,
+            "negative_support": 95,
+            "sensitivity": 0.6857142857142857,
+            "specificity": 0.8315789473684211
+          },
+          "1.030": {
+            "tp": 35,
+            "fn": 4,
+            "fp": 12,
+            "tn": 79,
+            "positive_support": 39,
+            "negative_support": 91,
+            "sensitivity": 0.8974358974358975,
+            "specificity": 0.8681318681318682
+          }
+        },
+        "confusion": {
+          "labels": [
+            "1.000",
+            "1.005",
+            "1.010",
+            "1.015",
+            "1.020",
+            "1.025",
+            "1.030"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              4,
+              3,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              8,
+              7,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              3,
+              11,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              24,
+              9
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              35
+            ]
+          ]
+        },
+        "reference_label_thresholds": {},
+        "macro_sensitivity": 0.4851160535371062,
+        "macro_specificity": 0.9240666352979895,
+        "cohens_kappa": 0.4577475668160049
+      },
+      "Ketone": {
+        "n": 130,
+        "accuracy": 0.7,
+        "macro_f1_supported_reference_classes": 0.6079189544505452,
+        "unsupported_reference_classes": [
+          "Small 1.5",
+          "Moderate 4.0",
+          "8.0",
+          "Large 16"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 77,
+            "fn": 12,
+            "fp": 27,
+            "tn": 14,
+            "positive_support": 89,
+            "negative_support": 41,
+            "sensitivity": 0.8651685393258427,
+            "specificity": 0.34146341463414637
+          },
+          "Trace 0.5": {
+            "tp": 14,
+            "fn": 27,
+            "fp": 12,
+            "tn": 77,
+            "positive_support": 41,
+            "negative_support": 89,
+            "sensitivity": 0.34146341463414637,
+            "specificity": 0.8651685393258427
+          },
+          "Small 1.5": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Moderate 4.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "8.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Large 16": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 0.5",
+            "Small 1.5",
+            "Moderate 4.0",
+            "8.0",
+            "Large 16"
+          ],
+          "matrix": [
+            [
+              77,
+              12,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              27,
+              14,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 14,
+            "fn": 27,
+            "fp": 12,
+            "tn": 77,
+            "positive_support": 41,
+            "negative_support": 89,
+            "sensitivity": 0.34146341463414637,
+            "specificity": 0.8651685393258427,
+            "positive_levels": [
+              "8.0",
+              "Large 16",
+              "Moderate 4.0",
+              "Small 1.5",
+              "Trace 0.5"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.6033159769799945,
+        "macro_specificity": 0.8677719923266648,
+        "cohens_kappa": 0.2292490118577074
+      },
+      "Bilirubin": {
+        "n": 130,
+        "accuracy": 0.7615384615384615,
+        "macro_f1_supported_reference_classes": 0.5156106238115684,
+        "unsupported_reference_classes": [
+          "Large 100"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 46,
+            "fn": 17,
+            "fp": 10,
+            "tn": 57,
+            "positive_support": 63,
+            "negative_support": 67,
+            "sensitivity": 0.7301587301587301,
+            "specificity": 0.8507462686567164
+          },
+          "Small 17": {
+            "tp": 53,
+            "fn": 10,
+            "fp": 21,
+            "tn": 46,
+            "positive_support": 63,
+            "negative_support": 67,
+            "sensitivity": 0.8412698412698413,
+            "specificity": 0.6865671641791045
+          },
+          "Moderate 50": {
+            "tp": 0,
+            "fn": 4,
+            "fp": 0,
+            "tn": 126,
+            "positive_support": 4,
+            "negative_support": 126,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "Large 100": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Small 17",
+            "Moderate 50",
+            "Large 100"
+          ],
+          "matrix": [
+            [
+              46,
+              17,
+              0,
+              0
+            ],
+            [
+              10,
+              53,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 57,
+            "fn": 10,
+            "fp": 17,
+            "tn": 46,
+            "positive_support": 67,
+            "negative_support": 63,
+            "sensitivity": 0.8507462686567164,
+            "specificity": 0.7301587301587301,
+            "positive_levels": [
+              "Large 100",
+              "Moderate 50",
+              "Small 17"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.5238095238095238,
+        "macro_specificity": 0.8843283582089552,
+        "cohens_kappa": 0.5373134328358208
+      },
+      "Glucose": {
+        "n": 130,
+        "accuracy": 0.9461538461538461,
+        "macro_f1_supported_reference_classes": 0.35588477366255145,
+        "unsupported_reference_classes": [
+          "15 +"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 119,
+            "fn": 0,
+            "fp": 5,
+            "tn": 6,
+            "positive_support": 119,
+            "negative_support": 11,
+            "sensitivity": 1.0,
+            "specificity": 0.5454545454545454
+          },
+          "Trace 5": {
+            "tp": 0,
+            "fn": 3,
+            "fp": 0,
+            "tn": 127,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "15 +": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "30 ++": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "60 +++": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 1,
+            "tn": 128,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 0.9922480620155039
+          },
+          "110 ++++": {
+            "tp": 4,
+            "fn": 1,
+            "fp": 1,
+            "tn": 124,
+            "positive_support": 5,
+            "negative_support": 125,
+            "sensitivity": 0.8,
+            "specificity": 0.992
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 5",
+            "15 +",
+            "30 ++",
+            "60 +++",
+            "110 ++++"
+          ],
+          "matrix": [
+            [
+              119,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              4
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 6,
+            "fn": 5,
+            "fp": 0,
+            "tn": 119,
+            "positive_support": 11,
+            "negative_support": 119,
+            "sensitivity": 0.5454545454545454,
+            "specificity": 1.0,
+            "positive_levels": [
+              "110 ++++",
+              "15 +",
+              "30 ++",
+              "60 +++",
+              "Trace 5"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.36,
+        "macro_specificity": 0.9216171012450082,
+        "cohens_kappa": 0.5703493862134088
+      }
+    },
+    "sqrt_inverse": {
+      "Leukocytes": {
+        "n": 130,
+        "accuracy": 0.5692307692307692,
+        "macro_f1_supported_reference_classes": 0.3761771561771562,
+        "unsupported_reference_classes": [],
+        "class_metrics": {
+          "Neg": {
+            "tp": 55,
+            "fn": 21,
+            "fp": 25,
+            "tn": 29,
+            "positive_support": 76,
+            "negative_support": 54,
+            "sensitivity": 0.7236842105263158,
+            "specificity": 0.5370370370370371
+          },
+          "Trace 15": {
+            "tp": 14,
+            "fn": 24,
+            "fp": 25,
+            "tn": 67,
+            "positive_support": 38,
+            "negative_support": 92,
+            "sensitivity": 0.3684210526315789,
+            "specificity": 0.7282608695652174
+          },
+          "Small 70": {
+            "tp": 2,
+            "fn": 10,
+            "fp": 1,
+            "tn": 117,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.16666666666666666,
+            "specificity": 0.9915254237288136
+          },
+          "Moderate 125": {
+            "tp": 3,
+            "fn": 0,
+            "fp": 5,
+            "tn": 122,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 1.0,
+            "specificity": 0.9606299212598425
+          },
+          "Large 500": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 129,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 15",
+            "Small 70",
+            "Moderate 125",
+            "Large 500"
+          ],
+          "matrix": [
+            [
+              55,
+              20,
+              0,
+              1,
+              0
+            ],
+            [
+              21,
+              14,
+              1,
+              2,
+              0
+            ],
+            [
+              3,
+              5,
+              2,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "female_le_small_or_higher": {
+            "tp": 7,
+            "fn": 9,
+            "fp": 4,
+            "tn": 110,
+            "positive_support": 16,
+            "negative_support": 114,
+            "sensitivity": 0.4375,
+            "specificity": 0.9649122807017544,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70"
+            ]
+          },
+          "male_le_trace_or_higher": {
+            "tp": 29,
+            "fn": 25,
+            "fp": 21,
+            "tn": 55,
+            "positive_support": 54,
+            "negative_support": 76,
+            "sensitivity": 0.5370370370370371,
+            "specificity": 0.7236842105263158,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70",
+              "Trace 15"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 29,
+            "fn": 25,
+            "fp": 21,
+            "tn": 55,
+            "positive_support": 54,
+            "negative_support": 76,
+            "sensitivity": 0.5370370370370371,
+            "specificity": 0.7236842105263158,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70",
+              "Trace 15"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.45175438596491235,
+        "macro_specificity": 0.8434906503181822,
+        "cohens_kappa": 0.215348135374003
+      },
+      "Nitrite": {
+        "n": 130,
+        "accuracy": 0.9846153846153847,
+        "macro_f1_supported_reference_classes": 0.49612403100775193,
+        "unsupported_reference_classes": [],
+        "class_metrics": {
+          "Neg": {
+            "tp": 128,
+            "fn": 0,
+            "fp": 2,
+            "tn": 0,
+            "positive_support": 128,
+            "negative_support": 2,
+            "sensitivity": 1.0,
+            "specificity": 0.0
+          },
+          "Positive": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              128,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "nitrite_positive": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "positive_levels": [
+              "Positive"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.5,
+        "macro_specificity": 0.5,
+        "cohens_kappa": 0.0
+      },
+      "Urobilinogen": {
+        "n": 130,
+        "accuracy": 0.8,
+        "macro_f1_supported_reference_classes": 0.6678459119496856,
+        "unsupported_reference_classes": [
+          "32",
+          "64",
+          "128"
+        ],
+        "class_metrics": {
+          "3.2": {
+            "tp": 93,
+            "fn": 9,
+            "fp": 17,
+            "tn": 11,
+            "positive_support": 102,
+            "negative_support": 28,
+            "sensitivity": 0.9117647058823529,
+            "specificity": 0.39285714285714285
+          },
+          "16": {
+            "tp": 11,
+            "fn": 17,
+            "fp": 9,
+            "tn": 93,
+            "positive_support": 28,
+            "negative_support": 102,
+            "sensitivity": 0.39285714285714285,
+            "specificity": 0.9117647058823529
+          },
+          "32": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "64": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "128": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "3.2",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "matrix": [
+            [
+              93,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              11,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_above_baseline_category": {
+            "tp": 11,
+            "fn": 17,
+            "fp": 9,
+            "tn": 93,
+            "positive_support": 28,
+            "negative_support": 102,
+            "sensitivity": 0.39285714285714285,
+            "specificity": 0.9117647058823529,
+            "positive_levels": [
+              "128",
+              "16",
+              "32",
+              "64"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.6523109243697479,
+        "macro_specificity": 0.8609243697478991,
+        "cohens_kappa": 0.33984375
+      },
+      "Protein": {
+        "n": 130,
+        "accuracy": 0.823076923076923,
+        "macro_f1_supported_reference_classes": 0.33555555555555555,
+        "unsupported_reference_classes": [
+          "1.0",
+          "3.0"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 101,
+            "fn": 11,
+            "fp": 12,
+            "tn": 6,
+            "positive_support": 112,
+            "negative_support": 18,
+            "sensitivity": 0.9017857142857143,
+            "specificity": 0.3333333333333333
+          },
+          "Trace": {
+            "tp": 6,
+            "fn": 6,
+            "fp": 9,
+            "tn": 109,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.5,
+            "specificity": 0.923728813559322
+          },
+          "0.3": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "1.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "3.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          ">=20.0": {
+            "tp": 0,
+            "fn": 4,
+            "fp": 2,
+            "tn": 124,
+            "positive_support": 4,
+            "negative_support": 126,
+            "sensitivity": 0.0,
+            "specificity": 0.9841269841269841
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace",
+            "0.3",
+            "1.0",
+            "3.0",
+            ">=20.0"
+          ],
+          "matrix": [
+            [
+              101,
+              9,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              6,
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "renal_protein_0_3_or_higher": {
+            "tp": 0,
+            "fn": 6,
+            "fp": 2,
+            "tn": 122,
+            "positive_support": 6,
+            "negative_support": 124,
+            "sensitivity": 0.0,
+            "specificity": 0.9838709677419355,
+            "positive_levels": [
+              "0.3",
+              "1.0",
+              "3.0",
+              ">=20.0"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 6,
+            "fn": 12,
+            "fp": 11,
+            "tn": 101,
+            "positive_support": 18,
+            "negative_support": 112,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.9017857142857143,
+            "positive_levels": [
+              "0.3",
+              "1.0",
+              "3.0",
+              ">=20.0",
+              "Trace"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.3504464285714286,
+        "macro_specificity": 0.8735315218366067,
+        "cohens_kappa": 0.2628205128205129
+      },
+      "pH": {
+        "n": 130,
+        "accuracy": 0.7230769230769231,
+        "macro_f1_supported_reference_classes": 0.5453631284916202,
+        "unsupported_reference_classes": [
+          "6.5",
+          "8.0"
+        ],
+        "class_metrics": {
+          "5.0": {
+            "tp": 74,
+            "fn": 18,
+            "fp": 13,
+            "tn": 25,
+            "positive_support": 92,
+            "negative_support": 38,
+            "sensitivity": 0.8043478260869565,
+            "specificity": 0.6578947368421053
+          },
+          "6.0": {
+            "tp": 17,
+            "fn": 15,
+            "fp": 19,
+            "tn": 79,
+            "positive_support": 32,
+            "negative_support": 98,
+            "sensitivity": 0.53125,
+            "specificity": 0.8061224489795918
+          },
+          "6.5": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 3,
+            "tn": 127,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 0.9769230769230769
+          },
+          "7.0": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 1,
+            "tn": 126,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.9921259842519685
+          },
+          "7.5": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 0,
+            "tn": 129,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "8.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "8.5": {
+            "tp": 2,
+            "fn": 0,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 1.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "5.0",
+            "6.0",
+            "6.5",
+            "7.0",
+            "7.5",
+            "8.0",
+            "8.5"
+          ],
+          "matrix": [
+            [
+              74,
+              18,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              17,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "reference_label_thresholds": {},
+        "macro_sensitivity": 0.533786231884058,
+        "macro_specificity": 0.9190094638566776,
+        "cohens_kappa": 0.39487975174553924
+      },
+      "Blood": {
+        "n": 130,
+        "accuracy": 0.9076923076923077,
+        "macro_f1_supported_reference_classes": 0.630174672489083,
+        "unsupported_reference_classes": [
+          "Hemolyzed 10",
+          "Moderate 80"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 110,
+            "fn": 5,
+            "fp": 4,
+            "tn": 11,
+            "positive_support": 115,
+            "negative_support": 15,
+            "sensitivity": 0.9565217391304348,
+            "specificity": 0.7333333333333333
+          },
+          "Non-hemolyzed 10": {
+            "tp": 7,
+            "fn": 5,
+            "fp": 6,
+            "tn": 112,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.5833333333333334,
+            "specificity": 0.9491525423728814
+          },
+          "Hemolyzed 10": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Small 25": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 2,
+            "tn": 126,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 0.984375
+          },
+          "Moderate 80": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Large 200": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 129,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 1.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Non-hemolyzed 10",
+            "Hemolyzed 10",
+            "Small 25",
+            "Moderate 80",
+            "Large 200"
+          ],
+          "matrix": [
+            [
+              110,
+              4,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              4,
+              7,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "female_blood_study_positive": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 2,
+            "tn": 125,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.984251968503937,
+            "positive_levels": [
+              "Hemolyzed 10",
+              "Large 200",
+              "Moderate 80",
+              "Small 25"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 11,
+            "fn": 4,
+            "fp": 5,
+            "tn": 110,
+            "positive_support": 15,
+            "negative_support": 115,
+            "sensitivity": 0.7333333333333333,
+            "specificity": 0.9565217391304348,
+            "positive_levels": [
+              "Hemolyzed 10",
+              "Large 200",
+              "Moderate 80",
+              "Non-hemolyzed 10",
+              "Small 25"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.634963768115942,
+        "macro_specificity": 0.9444768126177024,
+        "cohens_kappa": 0.5701295122623312
+      },
+      "Specific Gravity": {
+        "n": 130,
+        "accuracy": 0.6461538461538462,
+        "macro_f1_supported_reference_classes": 0.6150326797385621,
+        "unsupported_reference_classes": [
+          "1.000"
+        ],
+        "class_metrics": {
+          "1.000": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "1.005": {
+            "tp": 4,
+            "fn": 1,
+            "fp": 1,
+            "tn": 124,
+            "positive_support": 5,
+            "negative_support": 125,
+            "sensitivity": 0.8,
+            "specificity": 0.992
+          },
+          "1.010": {
+            "tp": 5,
+            "fn": 6,
+            "fp": 4,
+            "tn": 115,
+            "positive_support": 11,
+            "negative_support": 119,
+            "sensitivity": 0.45454545454545453,
+            "specificity": 0.9663865546218487
+          },
+          "1.015": {
+            "tp": 9,
+            "fn": 10,
+            "fp": 8,
+            "tn": 103,
+            "positive_support": 19,
+            "negative_support": 111,
+            "sensitivity": 0.47368421052631576,
+            "specificity": 0.9279279279279279
+          },
+          "1.020": {
+            "tp": 8,
+            "fn": 13,
+            "fp": 11,
+            "tn": 98,
+            "positive_support": 21,
+            "negative_support": 109,
+            "sensitivity": 0.38095238095238093,
+            "specificity": 0.8990825688073395
+          },
+          "1.025": {
+            "tp": 23,
+            "fn": 12,
+            "fp": 11,
+            "tn": 84,
+            "positive_support": 35,
+            "negative_support": 95,
+            "sensitivity": 0.6571428571428571,
+            "specificity": 0.8842105263157894
+          },
+          "1.030": {
+            "tp": 35,
+            "fn": 4,
+            "fp": 11,
+            "tn": 80,
+            "positive_support": 39,
+            "negative_support": 91,
+            "sensitivity": 0.8974358974358975,
+            "specificity": 0.8791208791208791
+          }
+        },
+        "confusion": {
+          "labels": [
+            "1.000",
+            "1.005",
+            "1.010",
+            "1.015",
+            "1.020",
+            "1.025",
+            "1.030"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              5,
+              3,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              9,
+              7,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              8,
+              7,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              3,
+              23,
+              8
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              35
+            ]
+          ]
+        },
+        "reference_label_thresholds": {},
+        "macro_sensitivity": 0.6106268001004843,
+        "macro_specificity": 0.9355326366848266,
+        "cohens_kappa": 0.5424636572302983
+      },
+      "Ketone": {
+        "n": 130,
+        "accuracy": 0.6923076923076923,
+        "macro_f1_supported_reference_classes": 0.652499331729484,
+        "unsupported_reference_classes": [
+          "Small 1.5",
+          "Moderate 4.0",
+          "8.0",
+          "Large 16"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 67,
+            "fn": 22,
+            "fp": 18,
+            "tn": 23,
+            "positive_support": 89,
+            "negative_support": 41,
+            "sensitivity": 0.7528089887640449,
+            "specificity": 0.5609756097560976
+          },
+          "Trace 0.5": {
+            "tp": 23,
+            "fn": 18,
+            "fp": 22,
+            "tn": 67,
+            "positive_support": 41,
+            "negative_support": 89,
+            "sensitivity": 0.5609756097560976,
+            "specificity": 0.7528089887640449
+          },
+          "Small 1.5": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Moderate 4.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "8.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Large 16": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 0.5",
+            "Small 1.5",
+            "Moderate 4.0",
+            "8.0",
+            "Large 16"
+          ],
+          "matrix": [
+            [
+              67,
+              22,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              18,
+              23,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 23,
+            "fn": 18,
+            "fp": 22,
+            "tn": 67,
+            "positive_support": 41,
+            "negative_support": 89,
+            "sensitivity": 0.5609756097560976,
+            "specificity": 0.7528089887640449,
+            "positive_levels": [
+              "8.0",
+              "Large 16",
+              "Moderate 4.0",
+              "Small 1.5",
+              "Trace 0.5"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.6568922992600712,
+        "macro_specificity": 0.8856307664200237,
+        "cohens_kappa": 0.30574098798397864
+      },
+      "Bilirubin": {
+        "n": 130,
+        "accuracy": 0.7538461538461538,
+        "macro_f1_supported_reference_classes": 0.5147889664340313,
+        "unsupported_reference_classes": [
+          "Large 100"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 46,
+            "fn": 17,
+            "fp": 9,
+            "tn": 58,
+            "positive_support": 63,
+            "negative_support": 67,
+            "sensitivity": 0.7301587301587301,
+            "specificity": 0.8656716417910447
+          },
+          "Small 17": {
+            "tp": 52,
+            "fn": 11,
+            "fp": 21,
+            "tn": 46,
+            "positive_support": 63,
+            "negative_support": 67,
+            "sensitivity": 0.8253968253968254,
+            "specificity": 0.6865671641791045
+          },
+          "Moderate 50": {
+            "tp": 0,
+            "fn": 4,
+            "fp": 2,
+            "tn": 124,
+            "positive_support": 4,
+            "negative_support": 126,
+            "sensitivity": 0.0,
+            "specificity": 0.9841269841269841
+          },
+          "Large 100": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Small 17",
+            "Moderate 50",
+            "Large 100"
+          ],
+          "matrix": [
+            [
+              46,
+              17,
+              0,
+              0
+            ],
+            [
+              9,
+              52,
+              2,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 58,
+            "fn": 9,
+            "fp": 17,
+            "tn": 46,
+            "positive_support": 67,
+            "negative_support": 63,
+            "sensitivity": 0.8656716417910447,
+            "specificity": 0.7301587301587301,
+            "positive_levels": [
+              "Large 100",
+              "Moderate 50",
+              "Small 17"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.5185185185185185,
+        "macro_specificity": 0.8840914475242834,
+        "cohens_kappa": 0.5287720888083371
+      },
+      "Glucose": {
+        "n": 130,
+        "accuracy": 0.8615384615384616,
+        "macro_f1_supported_reference_classes": 0.3710869565217391,
+        "unsupported_reference_classes": [
+          "15 +"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 107,
+            "fn": 12,
+            "fp": 4,
+            "tn": 7,
+            "positive_support": 119,
+            "negative_support": 11,
+            "sensitivity": 0.8991596638655462,
+            "specificity": 0.6363636363636364
+          },
+          "Trace 5": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 12,
+            "tn": 115,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.905511811023622
+          },
+          "15 +": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "30 ++": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "60 +++": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 1,
+            "tn": 128,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 0.9922480620155039
+          },
+          "110 ++++": {
+            "tp": 4,
+            "fn": 1,
+            "fp": 1,
+            "tn": 124,
+            "positive_support": 5,
+            "negative_support": 125,
+            "sensitivity": 0.8,
+            "specificity": 0.992
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 5",
+            "15 +",
+            "30 ++",
+            "60 +++",
+            "110 ++++"
+          ],
+          "matrix": [
+            [
+              107,
+              12,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              4
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 7,
+            "fn": 4,
+            "fp": 12,
+            "tn": 107,
+            "positive_support": 11,
+            "negative_support": 119,
+            "sensitivity": 0.6363636363636364,
+            "specificity": 0.8991596638655462,
+            "positive_levels": [
+              "110 ++++",
+              "15 +",
+              "30 ++",
+              "60 +++",
+              "Trace 5"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.4064985994397759,
+        "macro_specificity": 0.9210205849004605,
+        "cohens_kappa": 0.35466078323221173
+      }
+    },
+    "inverse": {
+      "Leukocytes": {
+        "n": 130,
+        "accuracy": 0.49230769230769234,
+        "macro_f1_supported_reference_classes": 0.36439784730131086,
+        "unsupported_reference_classes": [],
+        "class_metrics": {
+          "Neg": {
+            "tp": 34,
+            "fn": 42,
+            "fp": 8,
+            "tn": 46,
+            "positive_support": 76,
+            "negative_support": 54,
+            "sensitivity": 0.4473684210526316,
+            "specificity": 0.8518518518518519
+          },
+          "Trace 15": {
+            "tp": 24,
+            "fn": 14,
+            "fp": 37,
+            "tn": 55,
+            "positive_support": 38,
+            "negative_support": 92,
+            "sensitivity": 0.631578947368421,
+            "specificity": 0.5978260869565217
+          },
+          "Small 70": {
+            "tp": 3,
+            "fn": 9,
+            "fp": 8,
+            "tn": 110,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.25,
+            "specificity": 0.9322033898305084
+          },
+          "Moderate 125": {
+            "tp": 3,
+            "fn": 0,
+            "fp": 6,
+            "tn": 121,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 1.0,
+            "specificity": 0.952755905511811
+          },
+          "Large 500": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 7,
+            "tn": 122,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 0.9457364341085271
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 15",
+            "Small 70",
+            "Moderate 125",
+            "Large 500"
+          ],
+          "matrix": [
+            [
+              34,
+              32,
+              5,
+              1,
+              4
+            ],
+            [
+              8,
+              24,
+              2,
+              2,
+              2
+            ],
+            [
+              0,
+              5,
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "female_le_small_or_higher": {
+            "tp": 11,
+            "fn": 5,
+            "fp": 16,
+            "tn": 98,
+            "positive_support": 16,
+            "negative_support": 114,
+            "sensitivity": 0.6875,
+            "specificity": 0.8596491228070176,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70"
+            ]
+          },
+          "male_le_trace_or_higher": {
+            "tp": 46,
+            "fn": 8,
+            "fp": 42,
+            "tn": 34,
+            "positive_support": 54,
+            "negative_support": 76,
+            "sensitivity": 0.8518518518518519,
+            "specificity": 0.4473684210526316,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70",
+              "Trace 15"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 46,
+            "fn": 8,
+            "fp": 42,
+            "tn": 34,
+            "positive_support": 54,
+            "negative_support": 76,
+            "sensitivity": 0.8518518518518519,
+            "specificity": 0.4473684210526316,
+            "positive_levels": [
+              "Large 500",
+              "Moderate 125",
+              "Small 70",
+              "Trace 15"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.46578947368421053,
+        "macro_specificity": 0.856074733651844,
+        "cohens_kappa": 0.23556664290805418
+      },
+      "Nitrite": {
+        "n": 130,
+        "accuracy": 0.9846153846153847,
+        "macro_f1_supported_reference_classes": 0.49612403100775193,
+        "unsupported_reference_classes": [],
+        "class_metrics": {
+          "Neg": {
+            "tp": 128,
+            "fn": 0,
+            "fp": 2,
+            "tn": 0,
+            "positive_support": 128,
+            "negative_support": 2,
+            "sensitivity": 1.0,
+            "specificity": 0.0
+          },
+          "Positive": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Positive"
+          ],
+          "matrix": [
+            [
+              128,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "nitrite_positive": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0,
+            "positive_levels": [
+              "Positive"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.5,
+        "macro_specificity": 0.5,
+        "cohens_kappa": 0.0
+      },
+      "Urobilinogen": {
+        "n": 130,
+        "accuracy": 0.6538461538461539,
+        "macro_f1_supported_reference_classes": 0.5908804811525281,
+        "unsupported_reference_classes": [
+          "32",
+          "64",
+          "128"
+        ],
+        "class_metrics": {
+          "3.2": {
+            "tp": 68,
+            "fn": 34,
+            "fp": 11,
+            "tn": 17,
+            "positive_support": 102,
+            "negative_support": 28,
+            "sensitivity": 0.6666666666666666,
+            "specificity": 0.6071428571428571
+          },
+          "16": {
+            "tp": 17,
+            "fn": 11,
+            "fp": 34,
+            "tn": 68,
+            "positive_support": 28,
+            "negative_support": 102,
+            "sensitivity": 0.6071428571428571,
+            "specificity": 0.6666666666666666
+          },
+          "32": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "64": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "128": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "3.2",
+            "16",
+            "32",
+            "64",
+            "128"
+          ],
+          "matrix": [
+            [
+              68,
+              34,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              17,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_above_baseline_category": {
+            "tp": 17,
+            "fn": 11,
+            "fp": 34,
+            "tn": 68,
+            "positive_support": 28,
+            "negative_support": 102,
+            "sensitivity": 0.6071428571428571,
+            "specificity": 0.6666666666666666,
+            "positive_levels": [
+              "128",
+              "16",
+              "32",
+              "64"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.6369047619047619,
+        "macro_specificity": 0.8547619047619047,
+        "cohens_kappa": 0.21095225249527927
+      },
+      "Protein": {
+        "n": 130,
+        "accuracy": 0.6615384615384615,
+        "macro_f1_supported_reference_classes": 0.269478027250048,
+        "unsupported_reference_classes": [
+          "1.0",
+          "3.0"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 79,
+            "fn": 33,
+            "fp": 2,
+            "tn": 16,
+            "positive_support": 112,
+            "negative_support": 18,
+            "sensitivity": 0.7053571428571429,
+            "specificity": 0.8888888888888888
+          },
+          "Trace": {
+            "tp": 7,
+            "fn": 5,
+            "fp": 35,
+            "tn": 83,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.5833333333333334,
+            "specificity": 0.7033898305084746
+          },
+          "0.3": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 5,
+            "tn": 123,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 0.9609375
+          },
+          "1.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "3.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          ">=20.0": {
+            "tp": 0,
+            "fn": 4,
+            "fp": 2,
+            "tn": 124,
+            "positive_support": 4,
+            "negative_support": 126,
+            "sensitivity": 0.0,
+            "specificity": 0.9841269841269841
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace",
+            "0.3",
+            "1.0",
+            "3.0",
+            ">=20.0"
+          ],
+          "matrix": [
+            [
+              79,
+              29,
+              2,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              7,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "renal_protein_0_3_or_higher": {
+            "tp": 0,
+            "fn": 6,
+            "fp": 7,
+            "tn": 117,
+            "positive_support": 6,
+            "negative_support": 124,
+            "sensitivity": 0.0,
+            "specificity": 0.9435483870967742,
+            "positive_levels": [
+              "0.3",
+              "1.0",
+              "3.0",
+              ">=20.0"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 16,
+            "fn": 2,
+            "fp": 33,
+            "tn": 79,
+            "positive_support": 18,
+            "negative_support": 112,
+            "sensitivity": 0.8888888888888888,
+            "specificity": 0.7053571428571429,
+            "positive_levels": [
+              "0.3",
+              "1.0",
+              "3.0",
+              ">=20.0",
+              "Trace"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.32217261904761907,
+        "macro_specificity": 0.9228905339207246,
+        "cohens_kappa": 0.2170818505338079
+      },
+      "pH": {
+        "n": 130,
+        "accuracy": 0.6384615384615384,
+        "macro_f1_supported_reference_classes": 0.48495791384716946,
+        "unsupported_reference_classes": [
+          "6.5",
+          "8.0"
+        ],
+        "class_metrics": {
+          "5.0": {
+            "tp": 63,
+            "fn": 29,
+            "fp": 11,
+            "tn": 27,
+            "positive_support": 92,
+            "negative_support": 38,
+            "sensitivity": 0.6847826086956522,
+            "specificity": 0.7105263157894737
+          },
+          "6.0": {
+            "tp": 17,
+            "fn": 15,
+            "fp": 24,
+            "tn": 74,
+            "positive_support": 32,
+            "negative_support": 98,
+            "sensitivity": 0.53125,
+            "specificity": 0.7551020408163265
+          },
+          "6.5": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 4,
+            "tn": 126,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 0.9692307692307692
+          },
+          "7.0": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 6,
+            "tn": 121,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.952755905511811
+          },
+          "7.5": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 2,
+            "tn": 127,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 0.9844961240310077
+          },
+          "8.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "8.5": {
+            "tp": 2,
+            "fn": 0,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 1.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "5.0",
+            "6.0",
+            "6.5",
+            "7.0",
+            "7.5",
+            "8.0",
+            "8.5"
+          ],
+          "matrix": [
+            [
+              63,
+              24,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              17,
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "reference_label_thresholds": {},
+        "macro_sensitivity": 0.5098731884057971,
+        "macro_specificity": 0.9103015936256268,
+        "cohens_kappa": 0.301953615903119
+      },
+      "Blood": {
+        "n": 130,
+        "accuracy": 0.9,
+        "macro_f1_supported_reference_classes": 0.6460690045248869,
+        "unsupported_reference_classes": [
+          "Hemolyzed 10",
+          "Moderate 80"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 106,
+            "fn": 9,
+            "fp": 0,
+            "tn": 15,
+            "positive_support": 115,
+            "negative_support": 15,
+            "sensitivity": 0.9217391304347826,
+            "specificity": 1.0
+          },
+          "Non-hemolyzed 10": {
+            "tp": 10,
+            "fn": 2,
+            "fp": 10,
+            "tn": 108,
+            "positive_support": 12,
+            "negative_support": 118,
+            "sensitivity": 0.8333333333333334,
+            "specificity": 0.9152542372881356
+          },
+          "Hemolyzed 10": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Small 25": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 3,
+            "tn": 125,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 0.9765625
+          },
+          "Moderate 80": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Large 200": {
+            "tp": 1,
+            "fn": 0,
+            "fp": 0,
+            "tn": 129,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 1.0,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Non-hemolyzed 10",
+            "Hemolyzed 10",
+            "Small 25",
+            "Moderate 80",
+            "Large 200"
+          ],
+          "matrix": [
+            [
+              106,
+              8,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "female_blood_study_positive": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 3,
+            "tn": 124,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.9763779527559056,
+            "positive_levels": [
+              "Hemolyzed 10",
+              "Large 200",
+              "Moderate 80",
+              "Small 25"
+            ]
+          },
+          "analytical_any_nonnegative": {
+            "tp": 15,
+            "fn": 0,
+            "fp": 9,
+            "tn": 106,
+            "positive_support": 15,
+            "negative_support": 115,
+            "sensitivity": 1.0,
+            "specificity": 0.9217391304347826,
+            "positive_levels": [
+              "Hemolyzed 10",
+              "Large 200",
+              "Moderate 80",
+              "Non-hemolyzed 10",
+              "Small 25"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.688768115942029,
+        "macro_specificity": 0.9819694562146893,
+        "cohens_kappa": 0.6213309433116737
+      },
+      "Specific Gravity": {
+        "n": 130,
+        "accuracy": 0.6384615384615384,
+        "macro_f1_supported_reference_classes": 0.6083705911574763,
+        "unsupported_reference_classes": [
+          "1.000"
+        ],
+        "class_metrics": {
+          "1.000": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "1.005": {
+            "tp": 4,
+            "fn": 1,
+            "fp": 2,
+            "tn": 123,
+            "positive_support": 5,
+            "negative_support": 125,
+            "sensitivity": 0.8,
+            "specificity": 0.984
+          },
+          "1.010": {
+            "tp": 5,
+            "fn": 6,
+            "fp": 5,
+            "tn": 114,
+            "positive_support": 11,
+            "negative_support": 119,
+            "sensitivity": 0.45454545454545453,
+            "specificity": 0.957983193277311
+          },
+          "1.015": {
+            "tp": 9,
+            "fn": 10,
+            "fp": 7,
+            "tn": 104,
+            "positive_support": 19,
+            "negative_support": 111,
+            "sensitivity": 0.47368421052631576,
+            "specificity": 0.9369369369369369
+          },
+          "1.020": {
+            "tp": 12,
+            "fn": 9,
+            "fp": 15,
+            "tn": 94,
+            "positive_support": 21,
+            "negative_support": 109,
+            "sensitivity": 0.5714285714285714,
+            "specificity": 0.8623853211009175
+          },
+          "1.025": {
+            "tp": 19,
+            "fn": 16,
+            "fp": 7,
+            "tn": 88,
+            "positive_support": 35,
+            "negative_support": 95,
+            "sensitivity": 0.5428571428571428,
+            "specificity": 0.9263157894736842
+          },
+          "1.030": {
+            "tp": 34,
+            "fn": 5,
+            "fp": 11,
+            "tn": 80,
+            "positive_support": 39,
+            "negative_support": 91,
+            "sensitivity": 0.8717948717948718,
+            "specificity": 0.8791208791208791
+          }
+        },
+        "confusion": {
+          "labels": [
+            "1.000",
+            "1.005",
+            "1.010",
+            "1.015",
+            "1.020",
+            "1.025",
+            "1.030"
+          ],
+          "matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              5,
+              3,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              9,
+              7,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              3,
+              12,
+              3,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              7,
+              19,
+              8
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              1,
+              2,
+              34
+            ]
+          ]
+        },
+        "reference_label_thresholds": {},
+        "macro_sensitivity": 0.6190517085253927,
+        "macro_specificity": 0.9352488742728183,
+        "cohens_kappa": 0.5379612825166364
+      },
+      "Ketone": {
+        "n": 130,
+        "accuracy": 0.6230769230769231,
+        "macro_f1_supported_reference_classes": 0.6192696192696192,
+        "unsupported_reference_classes": [
+          "Small 1.5",
+          "Moderate 4.0",
+          "8.0",
+          "Large 16"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 47,
+            "fn": 42,
+            "fp": 7,
+            "tn": 34,
+            "positive_support": 89,
+            "negative_support": 41,
+            "sensitivity": 0.5280898876404494,
+            "specificity": 0.8292682926829268
+          },
+          "Trace 0.5": {
+            "tp": 34,
+            "fn": 7,
+            "fp": 42,
+            "tn": 47,
+            "positive_support": 41,
+            "negative_support": 89,
+            "sensitivity": 0.8292682926829268,
+            "specificity": 0.5280898876404494
+          },
+          "Small 1.5": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Moderate 4.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "8.0": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "Large 16": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 0.5",
+            "Small 1.5",
+            "Moderate 4.0",
+            "8.0",
+            "Large 16"
+          ],
+          "matrix": [
+            [
+              47,
+              42,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              34,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 34,
+            "fn": 7,
+            "fp": 42,
+            "tn": 47,
+            "positive_support": 41,
+            "negative_support": 89,
+            "sensitivity": 0.8292682926829268,
+            "specificity": 0.5280898876404494,
+            "positive_levels": [
+              "8.0",
+              "Large 16",
+              "Moderate 4.0",
+              "Small 1.5",
+              "Trace 0.5"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.6786790901616881,
+        "macro_specificity": 0.8928930300538961,
+        "cohens_kappa": 0.29048785921140563
+      },
+      "Bilirubin": {
+        "n": 130,
+        "accuracy": 0.7153846153846154,
+        "macro_f1_supported_reference_classes": 0.6453708370333038,
+        "unsupported_reference_classes": [
+          "Large 100"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 42,
+            "fn": 21,
+            "fp": 9,
+            "tn": 58,
+            "positive_support": 63,
+            "negative_support": 67,
+            "sensitivity": 0.6666666666666666,
+            "specificity": 0.8656716417910447
+          },
+          "Small 17": {
+            "tp": 47,
+            "fn": 16,
+            "fp": 19,
+            "tn": 48,
+            "positive_support": 63,
+            "negative_support": 67,
+            "sensitivity": 0.746031746031746,
+            "specificity": 0.7164179104477612
+          },
+          "Moderate 50": {
+            "tp": 4,
+            "fn": 0,
+            "fp": 9,
+            "tn": 117,
+            "positive_support": 4,
+            "negative_support": 126,
+            "sensitivity": 1.0,
+            "specificity": 0.9285714285714286
+          },
+          "Large 100": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Small 17",
+            "Moderate 50",
+            "Large 100"
+          ],
+          "matrix": [
+            [
+              42,
+              19,
+              2,
+              0
+            ],
+            [
+              9,
+              47,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 58,
+            "fn": 9,
+            "fp": 21,
+            "tn": 42,
+            "positive_support": 67,
+            "negative_support": 63,
+            "sensitivity": 0.8656716417910447,
+            "specificity": 0.6666666666666666,
+            "positive_levels": [
+              "Large 100",
+              "Moderate 50",
+              "Small 17"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.8042328042328042,
+        "macro_specificity": 0.8776652452025586,
+        "cohens_kappa": 0.4924554183813443
+      },
+      "Glucose": {
+        "n": 130,
+        "accuracy": 0.8307692307692308,
+        "macro_f1_supported_reference_classes": 0.3064327485380117,
+        "unsupported_reference_classes": [
+          "15 +"
+        ],
+        "class_metrics": {
+          "Neg": {
+            "tp": 105,
+            "fn": 14,
+            "fp": 4,
+            "tn": 7,
+            "positive_support": 119,
+            "negative_support": 11,
+            "sensitivity": 0.8823529411764706,
+            "specificity": 0.6363636363636364
+          },
+          "Trace 5": {
+            "tp": 1,
+            "fn": 2,
+            "fp": 14,
+            "tn": 113,
+            "positive_support": 3,
+            "negative_support": 127,
+            "sensitivity": 0.3333333333333333,
+            "specificity": 0.889763779527559
+          },
+          "15 +": {
+            "tp": 0,
+            "fn": 0,
+            "fp": 0,
+            "tn": 130,
+            "positive_support": 0,
+            "negative_support": 130,
+            "sensitivity": null,
+            "specificity": 1.0
+          },
+          "30 ++": {
+            "tp": 0,
+            "fn": 2,
+            "fp": 0,
+            "tn": 128,
+            "positive_support": 2,
+            "negative_support": 128,
+            "sensitivity": 0.0,
+            "specificity": 1.0
+          },
+          "60 +++": {
+            "tp": 0,
+            "fn": 1,
+            "fp": 3,
+            "tn": 126,
+            "positive_support": 1,
+            "negative_support": 129,
+            "sensitivity": 0.0,
+            "specificity": 0.9767441860465116
+          },
+          "110 ++++": {
+            "tp": 2,
+            "fn": 3,
+            "fp": 1,
+            "tn": 124,
+            "positive_support": 5,
+            "negative_support": 125,
+            "sensitivity": 0.4,
+            "specificity": 0.992
+          }
+        },
+        "confusion": {
+          "labels": [
+            "Neg",
+            "Trace 5",
+            "15 +",
+            "30 ++",
+            "60 +++",
+            "110 ++++"
+          ],
+          "matrix": [
+            [
+              105,
+              14,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              2
+            ]
+          ]
+        },
+        "reference_label_thresholds": {
+          "analytical_any_nonnegative": {
+            "tp": 7,
+            "fn": 4,
+            "fp": 14,
+            "tn": 105,
+            "positive_support": 11,
+            "negative_support": 119,
+            "sensitivity": 0.6363636363636364,
+            "specificity": 0.8823529411764706,
+            "positive_levels": [
+              "110 ++++",
+              "15 +",
+              "30 ++",
+              "60 +++",
+              "Trace 5"
+            ]
+          }
+        },
+        "macro_sensitivity": 0.32313725490196077,
+        "macro_specificity": 0.9158119336562845,
+        "cohens_kappa": 0.2602172788411794
+      }
+    }
+  },
+  "model_sha256": "1380d9e04d044413b42bd045e3c7370bf3d06a720695d2654598657234742279",
+  "archive_sha256": "f727b1a97850753e59cabd8f0d6800f89e595f6d141320b3d8a84afec1576d57",
+  "prediction_parity": true,
+  "development_training_pool": 235,
+  "target_groups": 66,
+  "exponents": {
+    "baseline": 0,
+    "sqrt_inverse": 0.5,
+    "inverse": 1
+  },
+  "bootstrap_seed": 20261214,
+  "recipes": {
+    "Leukocytes": {
+      "k": 31,
+      "metric": "manhattan",
+      "feature_transform": "circular_scaled"
+    },
+    "Nitrite": {
+      "k": 31,
+      "metric": "manhattan",
+      "feature_transform": "scaled"
+    },
+    "Urobilinogen": {
+      "k": 11,
+      "metric": "chebyshev",
+      "feature_transform": "scaled"
+    },
+    "Protein": {
+      "k": 41,
+      "metric": "manhattan",
+      "feature_transform": "circular_scaled"
+    },
+    "pH": {
+      "k": 15,
+      "metric": "euclidean",
+      "feature_transform": "circular_scaled"
+    },
+    "Blood": {
+      "k": 7,
+      "metric": "chebyshev",
+      "feature_transform": "circular_scaled"
+    },
+    "Specific Gravity": {
+      "k": 7,
+      "metric": "chebyshev",
+      "feature_transform": "circular_scaled"
+    },
+    "Ketone": {
+      "k": 31,
+      "metric": "chebyshev",
+      "feature_transform": "scaled"
+    },
+    "Bilirubin": {
+      "k": 41,
+      "metric": "euclidean",
+      "feature_transform": "scaled"
+    },
+    "Glucose": {
+      "k": 5,
+      "metric": "chebyshev",
+      "feature_transform": "scaled"
+    }
+  },
+  "versions": {
+    "python": "3.12.1",
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.8.0"
+  }
+}

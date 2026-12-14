@@ -1359,6 +1359,7 @@ class _AnalyteModel {
   final List<double>? scalerScale;
   final List<List<double>> trainVectors;
   final List<String> trainLabels;
+  final Map<String, double>? classVoteWeights;
 
   const _AnalyteModel({
     required this.k,
@@ -1370,10 +1371,23 @@ class _AnalyteModel {
     required this.scalerScale,
     required this.trainVectors,
     required this.trainLabels,
+    required this.classVoteWeights,
   });
 
   static _AnalyteModel fromJson(Map<String, dynamic> json) {
     final scaler = json['scaler'] as Map<String, dynamic>?;
+    final labels = (json['train_labels'] as List<dynamic>)
+        .map((v) => v.toString())
+        .toList(growable: false);
+    final weights = (json['class_vote_weights'] as Map<String, dynamic>?)?.map(
+      (label, value) => MapEntry(label, (value as num).toDouble()),
+    );
+    if (weights != null &&
+        (weights.length != labels.toSet().length ||
+            !weights.keys.toSet().containsAll(labels) ||
+            weights.values.any((v) => !v.isFinite || v <= 0))) {
+      throw FormatException('Invalid class vote weights.');
+    }
     return _AnalyteModel(
       k: (json['k'] as num?)?.round() ?? 1,
       metric: json['metric'] as String? ?? 'euclidean',
@@ -1393,9 +1407,8 @@ class _AnalyteModel {
                 .toList(growable: false),
           )
           .toList(growable: false),
-      trainLabels: (json['train_labels'] as List<dynamic>)
-          .map((v) => v.toString())
-          .toList(growable: false),
+      trainLabels: labels,
+      classVoteWeights: weights,
     );
   }
 
@@ -1420,14 +1433,27 @@ class _AnalyteModel {
     }
     distances.sort((a, b) => a.distance.compareTo(b.distance));
     final votes = <String, double>{};
+    final exactOnly = classVoteWeights != null &&
+        weights == 'distance' &&
+        distances.isNotEmpty &&
+        distances.first.distance == 0;
     for (final neighbor in distances.take(math.min(k, distances.length))) {
+      if (exactOnly && neighbor.distance != 0) break;
       final vote = weights == 'distance'
-          ? 1.0 / (neighbor.distance + 1e-9)
+          ? (classVoteWeights == null
+                ? 1.0 / (neighbor.distance + 1e-9)
+                : exactOnly ? 1.0 : 1.0 / neighbor.distance)
           : 1.0;
-      votes[neighbor.label] = (votes[neighbor.label] ?? 0.0) + vote;
+      final multiplier = classVoteWeights?[neighbor.label] ?? 1.0;
+      votes[neighbor.label] = (votes[neighbor.label] ?? 0.0) + vote * multiplier;
     }
     final ranked = votes.entries.toList()
-      ..sort((a, b) => b.value.compareTo(a.value));
+      ..sort((a, b) {
+        final byVote = b.value.compareTo(a.value);
+        return byVote == 0 && classVoteWeights != null
+            ? a.key.compareTo(b.key)
+            : byVote;
+      });
     if (ranked.isEmpty) {
       return const _Prediction(level: 'Unavailable', confidence: 0.0);
     }

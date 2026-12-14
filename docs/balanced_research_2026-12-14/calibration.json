@@ -1,0 +1,90 @@
+{
+  "frozen_cutoff": 0.52,
+  "grid": [
+    0.45,
+    0.46,
+    0.47,
+    0.48,
+    0.49,
+    0.5,
+    0.51,
+    0.52,
+    0.53,
+    0.54,
+    0.55,
+    0.56,
+    0.57,
+    0.58,
+    0.59,
+    0.6,
+    0.61,
+    0.62,
+    0.63,
+    0.64,
+    0.65,
+    0.66,
+    0.67,
+    0.68,
+    0.69,
+    0.7,
+    0.71,
+    0.72,
+    0.73,
+    0.74,
+    0.75
+  ],
+  "training_events": 235,
+  "target_groups": 66,
+  "basal": {
+    "scans": 130,
+    "accepted": 41,
+    "accepted_correct": 6,
+    "all_ten_correct": 13
+  },
+  "uncalibrated": {
+    "scans": 130,
+    "accepted": 15,
+    "accepted_correct": 2,
+    "all_ten_correct": 14
+  },
+  "nested": {
+    "scans": 130,
+    "accepted": 34,
+    "accepted_correct": 5,
+    "all_ten_correct": 14
+  },
+  "folds": [
+    {
+      "cutoff": 0.52,
+      "scans": 44,
+      "accepted": 11,
+      "accepted_correct": 1,
+      "all_ten_correct": 4
+    },
+    {
+      "cutoff": 0.5,
+      "scans": 43,
+      "accepted": 14,
+      "accepted_correct": 2,
+      "all_ten_correct": 4
+    },
+    {
+      "cutoff": 0.54,
+      "scans": 43,
+      "accepted": 9,
+      "accepted_correct": 2,
+      "all_ten_correct": 6
+    }
+  ],
+  "fitted_cutoff_apparent": {
+    "scans": 130,
+    "accepted": 34,
+    "accepted_correct": 6,
+    "all_ten_correct": 14
+  },
+  "support_sha256": "e4a79c42f508bc731678b5a7027dee9ee73745aa3ea242166b45581331d9585a",
+  "model_sha256": "a79525c433532ba235a00a7fad24d771688db9ab92d64108da82ba4224791121",
+  "baseline_model_sha256": "1380d9e04d044413b42bd045e3c7370bf3d06a720695d2654598657234742279",
+  "independent_validation": "pending",
+  "objective": "Closest to baseline supported scan coverage on inner out-of-fold predictions; highest cutoff breaks ties."
+}
